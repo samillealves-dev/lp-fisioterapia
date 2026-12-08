@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ✏️ TROCAR: título que aparece na aba do navegador e no Google -->
+    <title>Dra. Ana Souza | Fisioterapeuta</title>
+
+    <!-- ✏️ TROCAR: descrição que aparece nos resultados do Google -->
+    <meta name="description" content="Fisioterapia personalizada e acolhedora. Agende sua consulta.">
+
+    <!-- A ORDEM IMPORTA: do mais geral ao mais específico -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/sections/header.css">
+    <link rel="stylesheet" href="css/sections/hero.css">
+</head>
+
+<body>
+    <!-- ===================== HEADER ===================== -->
+    <header class="header">
+        <div class="container header__conteudo">
+
+            <!-- ✏️ TROCAR: nome ou logo da profissional -->
+            <a href="#inicio" class="header__logo"><img src="img/logo.png" alt="Dra. Ana Souza - Fisioterapeuta"></a>
+
+            <!-- Cada href aponta para o id de uma seção (vamos criá-las nas próximas etapas) -->
+            <nav class="header__menu" aria-label="Menu principal">
+                <a href="#sobre">Sobre Mim</a>
+                <a href="#tratamentos">Tratamentos</a>
+                <a href="#depoimentos">Depoimentos</a>
+                <a href="#duvidas">Dúvidas</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+            <!-- ✏️ TROCAR: número no formato 55 + DDD + número (fictício) -->
+            <!-- ✏️ TROCAR: o texto depois de ?text= é a mensagem pré-pronta (%20 = espaço) -->
+            <a href="https://wa.me/5585999999999?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta."
+                class="btn btn--primario" target="_blank" rel="noopener">
+                Agendar
+            </a>
+
+        </div>
+    </header>
+
+
+    <!-- ===================== HERO ===================== -->
+    <!-- id="inicio": é o destino do link da logo no header -->
+    <section class="hero" id="inicio">
+        <div class="container hero__conteudo">
+
+            <!-- Coluna 1: textos e botões -->
+            <div class="hero__texto">
+                <!-- ✏️ TROCAR: título de impacto -->
+                <h1>Recupere seus movimentos e viva sem dor</h1>
+
+                <!-- ✏️ TROCAR: subtítulo acolhedor -->
+                <p>Atendimento fisioterapêutico personalizado, com cuidado e atenção em cada etapa da sua recuperação.
+                </p>
+
+                <div class="hero__botoes">
+                    <!-- "Saiba Mais" rola até a seção Sobre (vamos criá-la na Etapa 3) -->
+                    <a href="#sobre" class="btn btn--secundario">Saiba Mais</a>
+
+                    <!-- ✏️ TROCAR: número e mensagem do WhatsApp -->
+                    <a href="https://wa.me/5585999999999?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta."
+                        class="btn btn--primario" target="_blank" rel="noopener">
+                        Agendar Consulta
+                    </a>
+                </div>
+            </div>
+
+            <!-- Coluna 2: foto -->
+            <div class="hero__imagem">
+                <!-- ✏️ TROCAR: foto (gerada por IA) e o texto alternativo -->
+                <img src="img/hero.jpeg" alt="Fisioterapeuta sorrindo em seu consultório">
+            </div>
+
+        </div>
+    </section>
+
+
+
+</body>
+
+
+</html>

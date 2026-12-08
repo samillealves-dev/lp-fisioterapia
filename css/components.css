@@ -1,0 +1,21 @@
+/* =========================================================
+   COMPONENTES REUTILIZÁVEIS
+   ========================================================= */
+
+/* Botão base: o formato que todos os botões do site usam */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: var(--raio-borda);
+  font-weight: 600;
+  transition: background-color 0.3s; /* suaviza a troca de cor no hover */
+}
+
+/* Variação de cor (modificador) */
+.btn--primario {
+  background-color: var(--cor-primaria);
+  color: var(--cor-fundo);
+}
+.btn--primario:hover {
+  background-color: var(--cor-primaria-escura);
+}

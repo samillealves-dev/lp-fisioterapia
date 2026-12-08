@@ -1,0 +1,46 @@
+/* =========================================================
+   BASE
+   Regras globais que valem para o site inteiro.
+   Não mexa aqui ao adaptar para um novo cliente.
+   ========================================================= */
+
+/* Reset: remove os espaçamentos "automáticos" de cada navegador */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* padding e borda não aumentam o tamanho do elemento */
+}
+
+/* Rolagem suave ao clicar nos links do menu (âncoras) */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Estilos padrão da página (usam as variáveis do variables.css) */
+body {
+  font-family: var(--fonte-base);
+  color: var(--cor-texto);
+  background-color: var(--cor-fundo);
+  line-height: 1.6; /* espaço entre linhas: melhora a leitura */
+}
+
+/* Imagem nunca ultrapassa o espaço dela: base da responsividade */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Links sem sublinhado, herdando a cor do texto ao redor */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+
+/* Container: centraliza o conteúdo e limita a largura */
+.container {
+  width: 100%;
+  max-width: var(--largura-maxima);
+  margin: 0 auto;   /* auto nas laterais = centraliza */
+  padding: 0 20px;  /* respiro nas bordas do celular */
+}

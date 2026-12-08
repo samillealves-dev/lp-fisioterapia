@@ -1,0 +1,41 @@
+/* =========================================================
+   HEADER
+   ========================================================= */
+.header {
+  position: sticky;      /* gruda no topo ao rolar */
+  top: 0;
+  z-index: 100;          /* fica por cima do resto do conteúdo */
+  background-color: var(--cor-fundo);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.header__conteudo {
+  display: flex;                   /* itens lado a lado */
+  justify-content: space-between;  /* eixo horizontal: espaço entre os itens */
+  align-items: center;             /* eixo vertical: centralizados */
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+
+/* A logo é uma imagem dentro do link */
+.header__logo img {
+  height: 70px;   /* ✏️ TROCAR: altura da logo (ajuste ao gosto) */
+  width: auto;    /* a largura acompanha, sem distorcer */
+}
+
+/* Mobile-first: no celular o menu fica escondido */
+.header__menu {
+  display: none;
+}
+
+/* A partir de 768px: mostra o menu, também em Flexbox */
+@media (min-width: 768px) {
+  .header__menu {
+    display: flex;
+    gap: 28px;   /* espaço entre os links */
+  }
+
+  .header__menu a:hover {
+    color: var(--cor-primaria);
+  }
+}

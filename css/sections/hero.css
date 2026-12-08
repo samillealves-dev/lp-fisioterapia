@@ -1,0 +1,14 @@
+/* =========================================================
+   HERO
+   ========================================================= */
+.hero {
+  background-color: var(--cor-secundaria); /* fundo suave: separa o hero do header */
+  padding: 48px 0;                         /* respiro em cima e embaixo */
+}
+
+/* Mobile-first: no celular, texto e imagem ficam um embaixo do outro */
+.hero__conteudo {
+  display: flex;
+  flex-direction: column;  /* itens empilhados */
+  gap: 32px;               /* espaço entre o texto e a imagem */
+}
