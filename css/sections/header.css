@@ -4,7 +4,7 @@
 .header {
   position: sticky;      /* gruda no topo ao rolar */
   top: 0;
-  z-index: 100;          /* fica por cima do resto do conteúdo */
+  z-index: 100;          /* fica por cima do resto do conteúdo */ /*define quem fica "por cima". Sem isso, as imagens passariam por cima do header ao rolar.*/
   background-color: var(--cor-fundo);
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
@@ -23,16 +23,99 @@
   width: auto;    /* a largura acompanha, sem distorcer */
 }
 
-/* Mobile-first: no celular o menu fica escondido */
-.header__menu {
-  display: none;
+/* Checkbox escondido (fica na tela, mas invisível: o teclado ainda alcança) */
+.header__toggle {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
 }
 
-/* A partir de 768px: mostra o menu, também em Flexbox */
+/* Agrupa o botão Agendar e o hambúrguer lado a lado */
+.header__acoes {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Botão hambúrguer: 3 linhas desenhadas só com CSS */
+.header__hamburguer {
+  padding: 10px;            /* aumenta a área de toque no celular */
+  cursor: pointer;
+}
+
+.header__hamburguer span,
+.header__hamburguer span::before,
+.header__hamburguer span::after {
+  display: block;
+  width: 24px;
+  height: 3px;
+  background-color: var(--cor-texto);
+  border-radius: 2px;
+}
+
+.header__hamburguer span {
+  position: relative;       /* referência para as linhas de cima e de baixo */
+}
+
+.header__hamburguer span::before,
+.header__hamburguer span::after {
+  content: "";
+  position: absolute;
+  left: 0;
+}
+
+.header__hamburguer span::before { top: -8px; }
+.header__hamburguer span::after  { top: 8px; }
+
+/* Mostra um contorno quando o teclado foca no checkbox invisível */
+.header__toggle:focus-visible ~ .header__acoes .header__hamburguer {
+  outline: 2px solid var(--cor-primaria);
+  border-radius: var(--raio-borda);
+}
+
+/* Mobile-first: o menu é um painel que abre embaixo do header */
+.header__menu {
+  display: none;            /* fechado por padrão */
+  position: absolute;       /* sai do fluxo e cola no .header (que é sticky) */
+  top: 100%;                /* começa exatamente onde o header termina */
+  left: 0;
+  right: 0;
+  flex-direction: column;
+  padding: 8px 20px 16px;
+  background-color: var(--cor-fundo);
+  box-shadow: 0 8px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* A mágica: checkbox marcado => o menu que vem depois dele aparece */
+.header__toggle:checked ~ .header__menu {
+  display: flex;
+}
+
+.header__menu a {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--cor-secundaria);
+}
+
+/* Desktop: some o hambúrguer e o menu vira a linha horizontal de antes */
 @media (min-width: 768px) {
+  .header__hamburguer {
+    display: none;
+  }
+
   .header__menu {
     display: flex;
-    gap: 28px;   /* espaço entre os links */
+    position: static;       /* volta para o fluxo normal */
+    flex-direction: row;
+    gap: 28px;
+    padding: 0;
+    background: none;
+    box-shadow: none;
+  }
+
+  .header__menu a {
+    padding: 0;
+    border-bottom: none;
   }
 
   .header__menu a:hover {

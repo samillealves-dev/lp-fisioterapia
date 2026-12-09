@@ -12,3 +12,60 @@
   flex-direction: column;  /* itens empilhados */
   gap: 32px;               /* espaço entre o texto e a imagem */
 }
+
+/* Texto do hero: título, parágrafo e botões empilhados com espaço controlado */
+.hero__texto {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;                /* espaço entre título, parágrafo e botões */
+}
+
+.hero__texto h1 {
+  font-size: 2rem;          /* 32px no celular */
+  line-height: 1.2;         /* sobrescreve o 1.6 herdado do body */
+}
+
+.hero__texto p {
+  font-size: 1.05rem;
+  color: var(--cor-texto-suave);
+}
+
+/* Os dois botões lado a lado; se não couberem, o segundo desce */
+.hero__botoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.hero__imagem img {
+  width: 100%;
+  border-radius: var(--raio-borda);
+}
+
+/* Desktop: texto à esquerda, foto à direita */
+@media (min-width: 768px) {
+  .hero {
+    padding: 72px 0;
+  }
+
+  .hero__conteudo {
+    flex-direction: row;     /* de coluna para linha: lado a lado */
+    align-items: center;     /* centraliza os dois lados na vertical */
+    gap: 48px;
+  }
+
+  .hero__texto,
+  .hero__imagem {
+    flex: 1;                 /* cada lado ocupa metade do espaço */
+  }
+
+  .hero__texto h1 {
+    font-size: 2.75rem;      /* título maior em tela grande */
+  }
+
+  .hero__imagem img {
+    height: 480px;           /* sem isso a foto vertical fica enorme */
+    object-fit: cover;       /* recorta a foto em vez de esticar */
+    object-position: center top; /* mantém o rosto visível no recorte */
+  }
+}

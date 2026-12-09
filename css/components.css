@@ -19,3 +19,12 @@
 .btn--primario:hover {
   background-color: var(--cor-primaria-escura);
 }
+
+/* Variação: botão só com contorno, menos destaque que o primário */
+.btn--secundario {
+  border: 2px solid var(--cor-primaria);
+  color: var(--cor-primaria);
+}
+.btn--secundario:hover {
+  background-color: var(--cor-secundaria);
+}
