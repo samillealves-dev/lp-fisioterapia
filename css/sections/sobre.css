@@ -1,0 +1,85 @@
+/* =========================================================
+   SOBRE MIM
+   ========================================================= */
+.sobre {
+  padding: 64px 0;   /* fundo branco (o do body): contrasta com o hero verde claro */
+}
+
+/* Mobile-first: uma coluna. O HTML tem texto primeiro,
+   mas column-reverse mostra a foto em cima */
+.sobre__conteudo {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 32px;
+}
+
+/* Coluna de texto: título, parágrafos, listas empilhados com espaço controlado */
+.sobre__texto {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.sobre__texto h2 {
+  font-size: 2rem;
+  line-height: 1.2;
+}
+
+.sobre__texto h3 {
+  font-size: 1.25rem;
+  line-height: 1.3;
+  margin-top: 8px;    /* um respiro extra antes de cada subtítulo */
+}
+
+/* Devolve o recuo da lista que o reset removeu (senão as bolinhas ficam para fora) */
+.sobre__texto ul {
+  padding-left: 20px;
+}
+
+.sobre__texto li {
+  margin-bottom: 6px;
+}
+
+/* Selo do CREFITO: só do tamanho do texto, em formato de "pílula" */
+.sobre__crefito {
+  align-self: flex-start;           /* não estica na largura toda */
+  padding: 4px 14px;
+  border-radius: 999px;             /* valor alto = cantos totalmente redondos */
+  background-color: var(--cor-secundaria);
+  color: var(--cor-primaria-escura);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.sobre__imagem img {
+  width: 100%;
+  border-radius: var(--raio-borda);
+}
+
+/* Desktop: duas colunas, foto à esquerda */
+@media (min-width: 768px) {
+  .sobre {
+    padding: 96px 0;
+  }
+
+  .sobre__conteudo {
+    flex-direction: row-reverse;    /* texto está primeiro no HTML; a foto vai para a esquerda */
+    align-items: center;
+    gap: 64px;
+  }
+
+  .sobre__texto,
+  .sobre__imagem {
+    flex: 1;                        /* cada lado ocupa metade */
+  }
+
+  .sobre__texto h2 {
+    font-size: 2.5rem;
+  }
+
+  .sobre__imagem img {
+    height: 520px;
+    object-fit: cover;
+    object-position: center top;
+  }
+} 
