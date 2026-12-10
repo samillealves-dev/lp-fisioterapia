@@ -12,6 +12,8 @@
   --cor-fundo: #ffffff;         /* fundo geral */
   --cor-destaque: #FFA500;    /* cor de destaque */
 
+  --sombra-card: 0 4px 12px rgba(0, 0, 0, 0.08);  /* sombra suave dos cards */
+
   /* Fontes */
   --fonte-base: 'Segoe UI', Arial, sans-serif;
 

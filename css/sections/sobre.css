@@ -2,7 +2,8 @@
    SOBRE MIM
    ========================================================= */
 .sobre {
-  padding: 64px 0;   /* fundo branco (o do body): contrasta com o hero verde claro */
+  padding: 64px 0;
+  /* fundo branco (o do body): contrasta com o hero verde claro */
 }
 
 /* Mobile-first: uma coluna. O HTML tem texto primeiro,
@@ -28,7 +29,8 @@
 .sobre__texto h3 {
   font-size: 1.25rem;
   line-height: 1.3;
-  margin-top: 8px;    /* um respiro extra antes de cada subtítulo */
+  margin-top: 8px;
+  /* um respiro extra antes de cada subtítulo */
 }
 
 /* Devolve o recuo da lista que o reset removeu (senão as bolinhas ficam para fora) */
@@ -42,9 +44,11 @@
 
 /* Selo do CREFITO: só do tamanho do texto, em formato de "pílula" */
 .sobre__crefito {
-  align-self: flex-start;           /* não estica na largura toda */
+  align-self: flex-start;
+  /* não estica na largura toda */
   padding: 4px 14px;
-  border-radius: 999px;             /* valor alto = cantos totalmente redondos */
+  border-radius: 999px;
+  /* valor alto = cantos totalmente redondos */
   background-color: var(--cor-secundaria);
   color: var(--cor-primaria-escura);
   font-size: 0.9rem;
@@ -56,6 +60,31 @@
   border-radius: var(--raio-borda);
 }
 
+
+/* Pilares */
+.sobre__pilares {
+  margin-top: 64px;
+}
+
+.sobre__subtitulo {
+  font-size: 1.75rem;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.sobre__intro {
+  margin: 8px 0 32px;
+  text-align: center;
+  color: var(--cor-texto-suave);
+}
+
+/* Grid: celular = 1 coluna */
+.sobre__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
 /* Desktop: duas colunas, foto à esquerda */
 @media (min-width: 768px) {
   .sobre {
@@ -63,14 +92,16 @@
   }
 
   .sobre__conteudo {
-    flex-direction: row-reverse;    /* texto está primeiro no HTML; a foto vai para a esquerda */
+    flex-direction: row-reverse;
+    /* texto está primeiro no HTML; a foto vai para a esquerda */
     align-items: center;
     gap: 64px;
   }
 
   .sobre__texto,
   .sobre__imagem {
-    flex: 1;                        /* cada lado ocupa metade */
+    flex: 1;
+    /* cada lado ocupa metade */
   }
 
   .sobre__texto h2 {
@@ -82,4 +113,26 @@
     object-fit: cover;
     object-position: center top;
   }
-} 
+
+}
+
+
+/* Tablet: 2 colunas */
+@media (min-width: 600px) {
+  .sobre__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+/* Computador: 4 colunas */
+@media (min-width: 992px) {
+  .sobre__pilares {
+    margin-top: 16px;
+  }
+
+  .sobre__grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+  }
+}
