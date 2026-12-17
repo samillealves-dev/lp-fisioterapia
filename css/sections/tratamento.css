@@ -1,0 +1,62 @@
+/* ============================================
+   SEÇÃO: TRATAMENTOS
+   Mobile-first: base = 1 coluna
+   ============================================ */
+
+.tratamentos {
+  padding: 64px 0;
+  background: var(--cor-secundaria); /* alterna com o fundo branco do "Sobre" */
+}
+
+/* Cabeçalho da seção (o reset zerou as margens, então definimos aqui) */
+.tratamentos__titulo {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.tratamentos__intro {
+  text-align: center;
+  max-width: 600px;                /* limita a linha para ficar legível */
+  margin: 0 auto 40px;             /* auto nas laterais = centraliza o bloco */
+  color: var(--cor-texto-suave);
+}
+
+/* Grid dos cards: no celular, 1 coluna */
+.tratamentos__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+/* Área do botão de WhatsApp */
+.tratamentos__acao {
+  margin-top: 40px;
+  text-align: center;
+}
+
+/* ====== TELAS MAIORES (ordem crescente, um @media por vez) ====== */
+
+/* 👇 SEU DESAFIO: complete aqui os @media (veja abaixo) */
+
+/* ====== TELAS MAIORES (ordem crescente, um @media por vez) ====== */
+
+/* Tablet pequeno: 2 colunas (6 cards = 3 linhas de 2) */
+@media (min-width: 600px) {
+  .tratamentos__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Tablet/notebook: mais respiro vertical na seção */
+@media (min-width: 768px) {
+  .tratamentos {
+    padding: 96px 0;
+  }
+}
+
+/* Desktop: 3 colunas (6 cards = 2 linhas de 3, sem sobrar nenhum sozinho) */
+@media (min-width: 992px) {
+  .tratamentos__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
