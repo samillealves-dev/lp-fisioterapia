@@ -101,7 +101,7 @@
 }
 
 /* Desktop: some o hambúrguer e o menu vira a linha horizontal de antes */
-@media (min-width: 768px) {
+@media (min-width: 900px) {
   .header__hamburguer {
     display: none;
   }
