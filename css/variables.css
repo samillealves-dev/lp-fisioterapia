@@ -20,4 +20,5 @@
   /* Medidas reutilizáveis */
   --largura-maxima: 1100px;     /* largura máxima do conteúdo */
   --raio-borda: 12px;           /* arredondamento de cards e botões */
+  --altura-logo: 70px;          /* ✏️ altura da logo no header (também ajusta a rolagem) */
 }

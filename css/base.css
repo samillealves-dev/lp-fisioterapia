@@ -14,6 +14,9 @@
 /* Rolagem suave ao clicar nos links do menu (âncoras) */
 html {
   scroll-behavior: smooth;
+  /* Reserva espaço no topo ao rolar até uma âncora, para o header fixo
+     não cobrir o título: altura da logo + padding do header (14 + 14) */
+  scroll-padding-top: calc(var(--altura-logo) + 28px);
 }
 
 /* Estilos padrão da página (usam as variáveis do variables.css) */

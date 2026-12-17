@@ -19,13 +19,16 @@
 
 /* A logo é uma imagem dentro do link */
 .header__logo img {
-  height: 70px;   /* ✏️ TROCAR: altura da logo (ajuste ao gosto) */
+  height: var(--altura-logo);   /* ✏️ TROCAR: altura da logo (ajuste ao gosto) */
   width: auto;    /* a largura acompanha, sem distorcer */
 }
 
-/* Checkbox escondido (fica na tela, mas invisível: o teclado ainda alcança) */
+/* Checkbox escondido. Fica "fixo" no meio da tela para o navegador
+   nunca precisar rolar a página até ele quando recebe foco */
 .header__toggle {
-  position: absolute;
+  position: fixed;
+  top: 50%;
+  left: 0;
   opacity: 0;
   width: 0;
   height: 0;
