@@ -1,0 +1,26 @@
+/* ============================================
+   BANNER CTA
+   ============================================ */
+
+.cta {
+  padding: 64px 0;
+  background: var(--cor-primaria-escura);
+  color: var(--cor-fundo);   /* texto branco */
+  text-align: center;
+}
+
+.cta__titulo {
+  margin-bottom: 16px;
+}
+
+.cta__texto {
+  max-width: 600px;
+  margin: 0 auto 32px;       /* auto nas laterais = centraliza o parágrafo */
+}
+
+/* Tablet em diante: mais respiro vertical */
+@media (min-width: 768px) {
+  .cta {
+    padding: 80px 0;
+  }
+}

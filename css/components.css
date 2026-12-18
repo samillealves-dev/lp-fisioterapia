@@ -29,6 +29,16 @@
   background-color: var(--cor-secundaria);
 }
 
+/* Botão de destaque (laranja): usar só nas chamadas principais */
+.btn--destaque {
+  background: var(--cor-destaque);
+  color: var(--cor-texto);
+}
+
+.btn--destaque:hover {
+  background: var(--cor-destaque-escura);
+}
+
 /* Card: caixinha reutilizável (pilares, tratamentos, depoimentos) */
 .card {
   padding: 24px;
