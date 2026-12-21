@@ -1,0 +1,90 @@
+/* ============================================
+   SEÇÃO: FAQ (mobile-first)
+   ============================================ */
+
+.faq {
+  padding: 64px 0;
+  background: var(--cor-secundaria);   /* alterna com o branco dos depoimentos */
+}
+
+.faq__titulo {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.faq__intro {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 40px;
+  color: var(--cor-texto-suave);
+}
+
+/* Lista: coluna centralizada, com largura máxima para leitura confortável */
+.faq__lista {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Cada item = um cartão branco */
+.faq__item {
+  background: var(--cor-fundo);
+  border-radius: var(--raio-borda);
+  box-shadow: var(--sombra-card);
+}
+
+/* A pergunta (summary): texto à esquerda, "+" à direita */
+.faq__pergunta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 24px;
+  font-weight: 600;
+  color: var(--cor-texto);
+  cursor: pointer;                 /* mãozinha ao passar o mouse */
+  list-style: none;                /* tira a setinha padrão */
+}
+
+/* Safari/Chrome antigos: esconde a setinha padrão */
+.faq__pergunta::-webkit-details-marker {
+  display: none;
+}
+
+.faq__pergunta:hover {
+  color: var(--cor-primaria-escura);
+}
+
+/* Foco do teclado visível (acessibilidade) */
+.faq__pergunta:focus-visible {
+  outline: 2px solid var(--cor-primaria);
+  outline-offset: 2px;
+  border-radius: var(--raio-borda);
+}
+
+/* O "+" desenhado pelo CSS */
+.faq__pergunta::after {
+  content: "+";
+  font-size: 1.5rem;
+  line-height: 1;
+  color: var(--cor-primaria);
+}
+
+/* Quando o item está aberto, o "+" vira "−" */
+.faq__item[open] .faq__pergunta::after {
+  content: "−";
+}
+
+.faq__resposta {
+  padding: 0 24px 20px;
+  color: var(--cor-texto-suave);
+}
+
+/* ====== TELAS MAIORES ====== */
+@media (min-width: 768px) {
+  .faq {
+    padding: 96px 0;
+  }
+}
