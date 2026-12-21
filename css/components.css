@@ -52,10 +52,17 @@
   display: block;          /* o span é "em linha" por padrão; assim ele ganha a margem embaixo */
   font-size: 2rem;
   margin-bottom: 12px;
+  color: var(--cor-primaria);
 }
 
 .card__titulo {
   font-size: 1.1rem;
   line-height: 1.3;
   margin-bottom: 8px;
+}
+
+.card__icone svg {
+  display: block;               /* tira o espacinho que o SVG inline cria embaixo */
+  width: 40px;
+  height: 40px;
 }
