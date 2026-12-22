@@ -1,0 +1,38 @@
+/* ============================================
+   BOTÃO FLUTUANTE DO WHATSAPP
+   ============================================ */
+
+.whatsapp-flutuante {
+  position: fixed;               /* fica colado na janela, mesmo ao rolar */
+  right: 16px;                   /* distância da borda direita */
+  bottom: 16px;                  /* distância da borda de baixo */
+  z-index: 1000;                 /* fica por cima de todo o resto */
+
+  display: flex;
+  align-items: center;
+  justify-content: center;       /* centraliza o ícone no círculo */
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;            /* quadrado + 50% = círculo */
+
+  background: var(--cor-whatsapp);
+  color: #fff;                   /* o SVG herda: ícone branco */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.whatsapp-flutuante svg {
+  width: 32px;
+  height: 32px;
+}
+
+.whatsapp-flutuante:hover {
+  background: var(--cor-whatsapp-escura);
+}
+
+/* Telas maiores: um pouco mais afastado das bordas */
+@media (min-width: 768px) {
+  .whatsapp-flutuante {
+    right: 24px;
+    bottom: 24px;
+  }
+}

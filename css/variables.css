@@ -12,6 +12,8 @@
   --cor-fundo: #ffffff;         /* fundo geral */
   --cor-destaque: #FFA500;    /* cor de destaque */
   --cor-destaque-escura: #e69500;
+  --cor-whatsapp: #25d366;
+  --cor-whatsapp-escura: #1da851;   /* hover */
 
   --sombra-card: 0 4px 12px rgba(0, 0, 0, 0.08);  /* sombra suave dos cards */
 
