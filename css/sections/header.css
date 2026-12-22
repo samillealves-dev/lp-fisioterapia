@@ -17,6 +17,10 @@
   padding-bottom: 14px;
 }
 
+.header__logo {
+  flex-shrink: 0;            /* o logo nunca encolhe */
+}
+
 /* A logo é uma imagem dentro do link */
 .header__logo img {
   height: var(--altura-logo);   /* ✏️ TROCAR: altura da logo (ajuste ao gosto) */

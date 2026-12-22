@@ -19,10 +19,18 @@
   color: var(--cor-texto-suave);
 }
 
+/* Celular/tablet: carrossel com rolagem lateral */
 .depoimentos__grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 24px;
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;                  /* rola para os lados */
+  scroll-snap-type: x mandatory;     /* o card "encaixa" ao soltar */
+  padding: 8px 4px 24px;             /* espaço para a sombra dos cards não ser cortada */
+}
+
+.depoimentos__grid > .depoimento {
+  flex: 0 0 85%;                     /* 85% da largura: o próximo card "espia" */
+  scroll-snap-align: center;
 }
 
 /* --- Card do depoimento --- */
@@ -66,6 +74,10 @@
 
 @media (min-width: 992px) {
   .depoimentos__grid {
+    display: grid;
     grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    overflow: visible;
+    padding: 0;
   }
 }

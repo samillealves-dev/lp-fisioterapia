@@ -23,5 +23,13 @@
   /* Medidas reutilizáveis */
   --largura-maxima: 1100px;     /* largura máxima do conteúdo */
   --raio-borda: 12px;           /* arredondamento de cards e botões */
-  --altura-logo: 70px;          /* ✏️ altura da logo no header (também ajusta a rolagem) */
+  --altura-logo: 40px;          /* ✏️ altura da logo no header (também ajusta a rolagem) */
+}
+
+
+/* logo depois do fechamento do :root */
+@media (min-width: 600px) {
+  :root {
+    --altura-logo: 70px;      /* telas maiores voltam ao tamanho de antes */
+  }
 }
