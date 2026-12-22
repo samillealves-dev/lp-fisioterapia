@@ -1,0 +1,76 @@
+/* ============================================
+   SEÇÃO: CONTATO E LOCALIZAÇÃO (mobile-first)
+   ============================================ */
+
+.contato {
+  padding: 64px 0;
+  background: var(--cor-fundo);
+}
+
+.contato__titulo {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.contato__intro {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 40px;
+  color: var(--cor-texto-suave);
+}
+
+/* Celular: 1 coluna (informações em cima, mapa embaixo) */
+.contato__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+}
+
+/* Coluna de informações: blocos empilhados */
+.contato__info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;       /* o botão não estica na largura toda */
+  gap: 24px;
+}
+
+.contato__bloco h3 {
+  margin-bottom: 8px;
+  color: var(--cor-primaria-escura);
+}
+
+address {
+  font-style: normal;            /* tira o itálico padrão da tag */
+  line-height: 1.7;
+}
+
+.contato__horarios {
+  list-style: none;              /* tira as bolinhas da lista */
+  line-height: 1.7;
+}
+
+/* Mapa */
+.contato__mapa {
+  border-radius: var(--raio-borda);
+  overflow: hidden;              /* corta o iframe nos cantos arredondados */
+  box-shadow: var(--sombra-card);
+}
+
+.contato__mapa iframe {
+  display: block;
+  width: 100%;
+  height: 360px;
+  border: 0;
+}
+
+/* ====== TELAS MAIORES ====== */
+@media (min-width: 768px) {
+  .contato {
+    padding: 96px 0;
+  }
+
+  .contato__grid {
+    grid-template-columns: 1fr 1fr;   /* duas colunas iguais */
+    align-items: center;
+  }
+}
