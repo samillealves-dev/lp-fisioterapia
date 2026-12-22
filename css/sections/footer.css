@@ -1,0 +1,101 @@
+/* ============================================
+   RODAPÉ (mobile-first)
+   ============================================ */
+
+.rodape {
+  background: var(--cor-primaria-escura);
+  color: var(--cor-fundo);              /* texto branco */
+}
+
+.rodape a:hover {
+  text-decoration: underline;
+}
+
+/* Blocos principais: 1 coluna no celular */
+.rodape__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  padding-top: 64px;
+  padding-bottom: 40px;
+}
+
+.rodape__nome {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.rodape__coluna h3 {
+  margin-bottom: 12px;
+  font-size: 1.1rem;
+}
+
+/* Redes sociais: ícones lado a lado, em quadradinhos */
+.rodape__redes {
+  list-style: none;
+  display: flex;                 /* antes era coluna; agora, linha */
+  gap: 12px;
+}
+
+.rodape__rede {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;                   /* 44px é o tamanho mínimo confortável para o toque */
+  height: 44px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.15);   /* branco translúcido sobre o verde */
+}
+
+.rodape__rede svg {
+  width: 22px;
+  height: 22px;
+}
+
+.rodape__rede:hover {
+  background: var(--cor-destaque);          /* laranja no hover */
+  color: var(--cor-texto);
+}
+
+/* Navegação: linha de links centralizada, com quebra se faltar espaço */
+.rodape__nav {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 24px 0;
+}
+
+.rodape__nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;                      /* quebra de linha no celular */
+  justify-content: center;
+  gap: 8px 24px;                        /* 8px entre linhas, 24px entre links */
+}
+
+/* Barra final */
+.rodape__base {
+  background: var(--cor-texto);
+  font-size: 0.9rem;
+}
+
+.rodape__base-conteudo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+  text-align: center;
+}
+
+/* ====== TELAS MAIORES ====== */
+@media (min-width: 768px) {
+  .rodape__grid {
+    grid-template-columns: 1.5fr 1fr 1fr;   /* a marca ganha mais espaço */
+  }
+
+  .rodape__base-conteudo {
+    flex-direction: row;
+    justify-content: space-between;         /* copyright à esquerda, crédito à direita */
+    text-align: left;
+  }
+}

@@ -39,10 +39,7 @@
   color: var(--cor-primaria-escura);
 }
 
-address {
-  font-style: normal;            /* tira o itálico padrão da tag */
-  line-height: 1.7;
-}
+
 
 .contato__horarios {
   list-style: none;              /* tira as bolinhas da lista */
