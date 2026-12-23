@@ -41,40 +41,39 @@
      ✏️ TROCAR: tudo abaixo deve ser IDÊNTICO ao rodapé e ao Perfil da Empresa no Google.
      Atenção: JSON não aceita comentários dentro do bloco, e vírgula errada quebra tudo. -->
     <script type="application/ld+json">
-        {
-            
-            "@context": "https://schema.org",
-            "@type": "Physiotherapy",
-            "name": "Dra. Ana Souza – Fisioterapia",
-            "description": "Atendimento fisioterapêutico personalizado: ortopédico, neurológico, pós-cirúrgico e pilates terapêutico.",
-            "url": "https://SEU-SITE.netlify.app/",
-            "image": "https://SEU-SITE.netlify.app/img/og-capa.jpg",
-            "telephone": "+55 85 99999-9999",
-            "address": {
-                "@type": "PostalAddress",
-                "streetAddress": "Rua Exemplo, 123 – Sala 405",
-                "addressLocality": "Fortaleza",
-                "addressRegion": "CE",
-                "postalCode": "60000-000",
-                "addressCountry": "BR"
+    {
+        "@context": "https://schema.org",
+        "@type": "Physiotherapy",
+        "name": "Dra. Ana Souza – Fisioterapia",
+        "description": "Atendimento fisioterapêutico personalizado: ortopédico, neurológico, pós-cirúrgico e pilates terapêutico.",
+        "url": "https://SEU-SITE.netlify.app/",
+        "image": "https://SEU-SITE.netlify.app/img/og-capa.jpg",
+        "telephone": "+55 85 99999-9999",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Rua Exemplo, 123 – Sala 405",
+            "addressLocality": "Fortaleza",
+            "addressRegion": "CE",
+            "postalCode": "60000-000",
+            "addressCountry": "BR"
+        },
+        "areaServed": ["Fortaleza", "Aldeota"],
+        "openingHoursSpecification": [
+            {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "opens": "08:00",
+            "closes": "18:00"
             },
-            "areaServed": ["Fortaleza", "Aldeota"],
-            "openingHoursSpecification": [
-                {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-                "opens": "08:00",
-                "closes": "18:00"
-                },
-                {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": "Saturday",
-                "opens": "08:00",
-                "closes": "12:00"
-                }
-            ]
+            {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "08:00",
+            "closes": "12:00"
             }
-            </script>
+        ]
+    }
+    </script>
 
 
     <!-- A ORDEM IMPORTA: do mais geral ao mais específico -->
@@ -533,7 +532,7 @@
 
                 <!-- O atributo "open" deixa este item aberto ao carregar a página -->
 
-                <details class="faq__item">
+                <details class="faq__item" name="faq">
                     <summary class="faq__pergunta">Como funciona a primeira consulta?</summary>
                     <p class="faq__resposta">
                         Começamos com uma avaliação: conversamos sobre seu histórico, suas queixas e
@@ -541,16 +540,16 @@
                     </p>
                 </details>
 
-                <details class="faq__item">
+                <details class="faq__item" name="faq">
                     <summary class="faq__pergunta">Preciso de pedido médico para começar?</summary>
-                    <p class="faq__resposta">
+                    <p class="faq__resposta" >
                         <!-- ✏️ TROCAR conforme a política da profissional -->
                         Para a avaliação, em geral não é obrigatório. Se você tiver exames ou laudos,
                         traga. Alguns convênios exigem pedido médico.
                     </p>
                 </details>
 
-                <details class="faq__item">
+                <details class="faq__item" name="faq">
                     <summary class="faq__pergunta">Quanto tempo dura cada sessão?</summary>
                     <p class="faq__resposta">
                         <!-- ✏️ TROCAR: duração real dos atendimentos -->
@@ -558,7 +557,7 @@
                     </p>
                 </details>
 
-                <details class="faq__item">
+                <details class="faq__item" name="faq">
                     <summary class="faq__pergunta">Quantas sessões vou precisar?</summary>
                     <p class="faq__resposta">
                         Depende do seu caso e de como você responde ao tratamento. Após a avaliação,
@@ -566,7 +565,7 @@
                     </p>
                 </details>
 
-                <details class="faq__item">
+                <details class="faq__item" name="faq">
                     <summary class="faq__pergunta">Vocês atendem por convênio?</summary>
                     <p class="faq__resposta">
                         <!-- ✏️ TROCAR: convênio, particular, recibo para reembolso -->
