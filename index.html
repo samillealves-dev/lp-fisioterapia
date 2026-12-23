@@ -37,6 +37,46 @@
     <meta property="og:image:alt" content="Fisioterapeuta sorrindo em consultório de fisioterapia claro e acolhedor">
 
 
+    <!-- ====== DADOS ESTRUTURADOS (Google) ======
+     ✏️ TROCAR: tudo abaixo deve ser IDÊNTICO ao rodapé e ao Perfil da Empresa no Google.
+     Atenção: JSON não aceita comentários dentro do bloco, e vírgula errada quebra tudo. -->
+    <script type="application/ld+json">
+        {
+            
+            "@context": "https://schema.org",
+            "@type": "Physiotherapy",
+            "name": "Dra. Ana Souza – Fisioterapia",
+            "description": "Atendimento fisioterapêutico personalizado: ortopédico, neurológico, pós-cirúrgico e pilates terapêutico.",
+            "url": "https://SEU-SITE.netlify.app/",
+            "image": "https://SEU-SITE.netlify.app/img/og-capa.jpg",
+            "telephone": "+55 85 99999-9999",
+            "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Rua Exemplo, 123 – Sala 405",
+                "addressLocality": "Fortaleza",
+                "addressRegion": "CE",
+                "postalCode": "60000-000",
+                "addressCountry": "BR"
+            },
+            "areaServed": ["Fortaleza", "Aldeota"],
+            "openingHoursSpecification": [
+                {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+                "opens": "08:00",
+                "closes": "18:00"
+                },
+                {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": "Saturday",
+                "opens": "08:00",
+                "closes": "12:00"
+                }
+            ]
+            }
+            </script>
+
+
     <!-- A ORDEM IMPORTA: do mais geral ao mais específico -->
     <link rel="stylesheet" href="css/variables.css">
     <link rel="stylesheet" href="css/base.css">
