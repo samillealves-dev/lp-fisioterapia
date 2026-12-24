@@ -18,9 +18,20 @@
   margin: 0 auto 32px;       /* auto nas laterais = centraliza o parágrafo */
 }
 
+/* No cta.css: o botão sobe levemente ao passar o mouse */
+.cta .btn--destaque {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cta .btn--destaque:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
 /* Tablet em diante: mais respiro vertical */
 @media (min-width: 768px) {
   .cta {
     padding: 80px 0;
   }
 }
+
