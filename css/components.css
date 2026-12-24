@@ -66,3 +66,46 @@
   width: 40px;
   height: 40px;
 }
+
+
+/* ==========================================================
+   HOVER: botões e cards
+   Só em aparelhos com mouse (hover: hover); anima só transform e sombra
+   ========================================================== */
+
+/* Prepara a transição (suaviza a mudança) */
+.btn {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+@media (hover: hover) {
+  .btn:hover {
+    transform: translateY(-2px);                 /* sobe um pouco */
+  }
+
+  .card:hover {
+    transform: translateY(-3px);                 /* mais discreto que o botão */
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12); /* sombra maior = "elevação" */
+  }
+}
+
+/* Ao clicar/pressionar o botão, ele "volta" para baixo */
+.btn:active {
+  transform: translateY(0);
+}
+
+/* Quem desativou animações: sem movimento */
+@media (prefers-reduced-motion: reduce) {
+  .btn,
+  .card {
+    transition: none;
+  }
+  .btn:hover,
+  .card:hover {
+    transform: none;
+  }
+}
