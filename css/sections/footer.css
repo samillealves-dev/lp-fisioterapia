@@ -76,6 +76,7 @@
 .rodape__base {
   background: var(--cor-texto);
   font-size: 0.9rem;
+  padding-bottom: 88px;
 }
 
 .rodape__base-conteudo {
