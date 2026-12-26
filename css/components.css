@@ -13,17 +13,17 @@
 
 /* Variação de cor (modificador) */
 .btn--primario {
-  background-color: var(--cor-primaria);
+  background-color: var(--cor-botao);
   color: var(--cor-fundo);
 }
 .btn--primario:hover {
-  background-color: var(--cor-primaria-escura);
+  background-color: var(--cor-botao-hover);
 }
 
 /* Variação: botão só com contorno, menos destaque que o primário */
 .btn--secundario {
   border: 2px solid var(--cor-primaria);
-  color: var(--cor-primaria);
+  color: var(--cor-primaria-escura);
 }
 .btn--secundario:hover {
   background-color: var(--cor-secundaria);

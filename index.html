@@ -49,7 +49,7 @@
         "name": "Dra. Ana Souza – Fisioterapia",
         "description": "Atendimento fisioterapêutico personalizado: ortopédico, neurológico, pós-cirúrgico e pilates terapêutico.",
         "url": "https://SEU-SITE.netlify.app/",
-        "image": "https://SEU-SITE.netlify.app/img/og-capa.jpg",
+        "image": "https://SEU-SITE.netlify.app/img/og-capa.png",
         "telephone": "+55 85 99999-9999",
         "address": {
             "@type": "PostalAddress",
@@ -110,11 +110,11 @@
         <div class="container header__conteudo">
 
             <!-- ✏️ TROCAR: nome ou logo da profissional -->
-            <a href="#inicio" class="header__logo"><img src="img/logo.png" alt="Dra. Ana Souza - Fisioterapeuta"></a>
+            <a href="#inicio" class="header__logo"><img src="img/logo.png" alt="Dra. Ana Souza – Fisioterapia"></a>
 
             <!-- Checkbox invisível: guarda se o menu está aberto (marcado) ou fechado.
             PRECISA vir antes do <nav> para o CSS conseguir alcançá-lo -->
-            <input type="checkbox" id="menu-toggle" class="header__toggle">
+            <input type="checkbox" id="menu-toggle" class="header__toggle" aria-label="Abrir ou fechar o menu">
 
             <!-- Cada href aponta para o id de uma seção -->
             <nav class="header__menu" aria-label="Menu principal">
@@ -136,7 +136,7 @@
                     Agendar
                 </a>
 
-                <label for="menu-toggle" class="header__hamburguer" aria-label="Abrir ou fechar o menu">
+                <label for="menu-toggle" class="header__hamburguer">
                     <span></span>
                 </label>
 
@@ -146,6 +146,8 @@
     </header>
 
 
+    <!-- ✅ Conteúdo principal da página -->
+    <main>
     <!-- ===================== HERO ===================== -->
     <!-- id="inicio": é o destino do link da logo no header -->
     <section class="hero" id="inicio">
@@ -177,7 +179,7 @@
             <div class="hero__imagem">
                 <!-- ✏️ TROCAR: foto (gerada por IA) e o texto alternativo -->
                 <img src="img/hero.png"
-                    alt="Dra. Ana Souza, fisioterapeuta, sorrindo de jaleco branco em seu consultório">
+                    alt="Dra. Ana Souza, fisioterapeuta, sentada à mesa do consultório, sorrindo, com um tablet e uma caneta à frente">
             </div>
 
         </div>
@@ -644,7 +646,10 @@
 
                 </div>
             </div>
+        </div>
     </section>
+
+    </main>
 
     <!-- ============================================
      RODAPÉ
