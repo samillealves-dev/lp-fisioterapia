@@ -18,7 +18,7 @@
   --sombra-card: 0 4px 12px rgba(0, 0, 0, 0.08);  /* sombra suave dos cards */
 
   /* Fontes */
-  --fonte-base: 'Segoe UI', Arial, sans-serif;
+  --fonte-base: 'Nunito', 'Segoe UI', Arial, sans-serif;
 
   /* Medidas reutilizáveis */
   --largura-maxima: 1100px;     /* largura máxima do conteúdo */
