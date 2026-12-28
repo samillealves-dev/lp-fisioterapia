@@ -6,6 +6,8 @@ Pensado para ser **adaptado com facilidade** a qualquer profissional e cidade.
 > ⚠️ **Projeto fictício.** A profissional "Dra. Ana Souza", o endereço, o telefone, o CREFITO
 > e os depoimentos são dados de exemplo. As fotos foram geradas com Inteligência Artificial.
 
+🔗 **[Ver o site online](https://lp-fisioterapia-template.netlify.app)**
+
 ## Visual
 
 | Desktop | Celular |
