@@ -12,4 +12,4 @@ linksDoMenu.forEach(function (link) {
     // 4) Ao clicar, desmarca o checkbox: o menu fecha
     menuToggle.checked = false;
   });
-});
+}); 
