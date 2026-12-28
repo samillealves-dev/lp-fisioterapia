@@ -36,3 +36,29 @@
     bottom: 24px;
   }
 }
+
+/* ===== PULSO DO BOTÃO ===== */
+
+/* Círculo extra atrás do botão, que cresce e some */
+.whatsapp-flutuante::after {
+  content: "";
+  position: absolute;
+  inset: 0;                    /* ocupa exatamente o tamanho do botão */
+  border-radius: inherit;      /* copia o formato redondo do botão */
+  background: var(--cor-whatsapp);
+  z-index: -1;                 /* fica atrás do ícone */
+  animation: pulso-whatsapp 2.2s ease-out infinite;
+}
+
+/* Começa do tamanho do botão e termina maior e invisível */
+@keyframes pulso-whatsapp {
+  0%   { transform: scale(1);   opacity: 0.6; }
+  100% { transform: scale(1.6); opacity: 0; }
+}
+
+/* Acessibilidade: quem pediu menos movimento no aparelho não vê a animação */
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-flutuante::after {
+    animation: none;
+  }
+}
